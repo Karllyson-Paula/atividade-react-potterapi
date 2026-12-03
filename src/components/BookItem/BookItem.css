@@ -1,0 +1,27 @@
+.book-item button {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 14px;
+  border: 1px solid #e8e2f2;
+  border-radius: 9px;
+  background: #fbfaff;
+  color: #302b3d;
+  text-align: left;
+  cursor: pointer;
+}
+
+.book-item button:hover {
+  border-color: #9b83c6;
+  background: #f2edfc;
+}
+
+.book-item-title {
+  font-weight: 700;
+}
+
+.book-item-year {
+  flex-shrink: 0;
+  color: #665a7d;
+}
